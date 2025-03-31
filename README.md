@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Commoner
+- 👋 Hi, I’m Krzysztof
 - 👀 I’m interested in devops/sre, linux, networking, kubernetes, cloud
 - 🌱 I’m currently working as SRE
 - 💞️ I’m looking to collaborate on infrastructure setup in projects
